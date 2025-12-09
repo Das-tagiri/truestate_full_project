@@ -1,0 +1,21 @@
+{
+  "name": "truestate_full_project",
+  "version": "1.0.0",
+  "description": "Overview A Retail Sales Management System implementing full-text search, multi-select filters, sorting, and server-side pagination on a structured sales dataset. The project follows the TruEstate SDE Intern assignment specification with a separate backend (API) and frontend (UI) and a documented architecture.",
+  "main": "import_csv_to_atlas.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.3",
+    "mongodb": "^7.0.0"
+  }
+}
